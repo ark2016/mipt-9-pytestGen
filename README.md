@@ -187,8 +187,6 @@ docker compose run --rm --build pytestgen
 - Образ llama.cpp зафиксирован тегом `server-b11459`. Время генерации на CPU зависит от машины;
   на реальной модели в этой документации оно не замерялось.
 
-Сценарий живой демонстрации на 10 минут: [docs/demo.md](docs/demo.md).
-
 ## CLI
 
 Глобальные опции указываются перед командой: `pytestgen --log-level DEBUG --log-format console generate ...`.
@@ -440,7 +438,7 @@ Workflow выполняет десять независимых частей и 
 │   └── log.py, errors.py
 ├── tests/                        # unit, integration, slow, fixtures
 ├── examples/                     # демо-проект (shop/pricing.py, shop/cart.py, textkit.py)
-├── docs/                         # architecture.md, adr/, demo.md
+├── docs/                         # architecture.md, adr/, evaluation/, action/
 ├── scripts/                      # pr_comment.py (для Action), llm-3b.env
 ├── action.yml                    # composite GitHub Action
 ├── .github/workflows/            # ci.yml, slow.yml, pr-tests.yml

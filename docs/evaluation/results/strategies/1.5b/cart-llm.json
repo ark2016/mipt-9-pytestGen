@@ -1,0 +1,173 @@
+{
+  "module": "shop.cart",
+  "strategy": "llm",
+  "output_path": "/home/runner/work/mipt-9-pytestGen/mipt-9-pytestGen/out/test_cart-llm.py",
+  "delta": {
+    "before": {
+      "covered_lines": 0,
+      "total_lines": 34,
+      "covered_branches": 0,
+      "total_branches": 14,
+      "line_percent": 0.0,
+      "branch_percent": 0.0
+    },
+    "after": {
+      "covered_lines": 26,
+      "total_lines": 34,
+      "covered_branches": 9,
+      "total_branches": 14,
+      "line_percent": 76.47058823529412,
+      "branch_percent": 64.28571428571429
+    },
+    "per_function": [
+      {
+        "function": "Cart.__init__",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 4,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 0.0,
+          "branch_percent": 100.0
+        },
+        "after": {
+          "covered_lines": 4,
+          "total_lines": 4,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "Cart.add_item",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 11,
+          "covered_branches": 0,
+          "total_branches": 8,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 10,
+          "total_lines": 11,
+          "covered_branches": 7,
+          "total_branches": 8,
+          "line_percent": 90.9090909090909,
+          "branch_percent": 87.5
+        }
+      },
+      {
+        "function": "Cart.remove_item",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 4,
+          "covered_branches": 0,
+          "total_branches": 2,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 4,
+          "total_lines": 4,
+          "covered_branches": 2,
+          "total_branches": 2,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "Cart.total",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 3,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 0.0,
+          "branch_percent": 100.0
+        },
+        "after": {
+          "covered_lines": 3,
+          "total_lines": 3,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "Cart.parse_qty",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 8,
+          "covered_branches": 0,
+          "total_branches": 4,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 1,
+          "total_lines": 8,
+          "covered_branches": 0,
+          "total_branches": 4,
+          "line_percent": 12.5,
+          "branch_percent": 0.0
+        }
+      }
+    ],
+    "line_gain": 76.47058823529412,
+    "branch_gain": 64.28571428571429
+  },
+  "kept_tests": 10,
+  "dropped": [
+    {
+      "name": "test_add_item_existing_item",
+      "function": "Cart.add_item",
+      "reason": "still_failing",
+      "detail": "Failed: DID NOT RAISE ValueError"
+    },
+    {
+      "name": "test_remove_item_non_positive_price",
+      "function": "Cart.remove_item",
+      "reason": "still_failing",
+      "detail": "ValueError: price must be positive"
+    },
+    {
+      "name": "test_remove_item_quantity_outside_range",
+      "function": "Cart.remove_item",
+      "reason": "still_failing",
+      "detail": "TypeError: Cart.remove_item() takes 2 positional arguments but 3 were given"
+    },
+    {
+      "name": "test_total_limited_customer",
+      "function": "Cart.total",
+      "reason": "still_failing",
+      "detail": "assert 70.0 == 33.0"
+    },
+    {
+      "name": "test_total_no_items",
+      "function": "Cart.total",
+      "reason": "still_failing",
+      "detail": "assert 70.0 == 0"
+    }
+  ],
+  "suspected_bugs": [],
+  "by_origin": [
+    {
+      "origin": "llm_free",
+      "tests": 10,
+      "arcs_added": 9
+    }
+  ],
+  "llm_usage": {
+    "requests": 40,
+    "cache_hits": 0,
+    "prompt_tokens": 20735,
+    "completion_tokens": 7788
+  },
+  "duration_s": 398.473400889,
+  "model": "qwen2.5-coder-1.5b-instruct",
+  "passed_first_run": 10,
+  "passed_after_repair": 0
+}

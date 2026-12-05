@@ -1,0 +1,149 @@
+{
+  "module": "shop.cart",
+  "strategy": "llm",
+  "output_path": "/home/runner/work/mipt-9-pytestGen/mipt-9-pytestGen/out/test_cart-llm.py",
+  "delta": {
+    "before": {
+      "covered_lines": 0,
+      "total_lines": 34,
+      "covered_branches": 0,
+      "total_branches": 14,
+      "line_percent": 0.0,
+      "branch_percent": 0.0
+    },
+    "after": {
+      "covered_lines": 14,
+      "total_lines": 34,
+      "covered_branches": 0,
+      "total_branches": 14,
+      "line_percent": 41.1764705882353,
+      "branch_percent": 0.0
+    },
+    "per_function": [
+      {
+        "function": "Cart.__init__",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 4,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 0.0,
+          "branch_percent": 100.0
+        },
+        "after": {
+          "covered_lines": 4,
+          "total_lines": 4,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "Cart.add_item",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 11,
+          "covered_branches": 0,
+          "total_branches": 8,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 1,
+          "total_lines": 11,
+          "covered_branches": 0,
+          "total_branches": 8,
+          "line_percent": 9.090909090909092,
+          "branch_percent": 0.0
+        }
+      },
+      {
+        "function": "Cart.remove_item",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 4,
+          "covered_branches": 0,
+          "total_branches": 2,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 1,
+          "total_lines": 4,
+          "covered_branches": 0,
+          "total_branches": 2,
+          "line_percent": 25.0,
+          "branch_percent": 0.0
+        }
+      },
+      {
+        "function": "Cart.total",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 3,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 0.0,
+          "branch_percent": 100.0
+        },
+        "after": {
+          "covered_lines": 3,
+          "total_lines": 3,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "Cart.parse_qty",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 8,
+          "covered_branches": 0,
+          "total_branches": 4,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 1,
+          "total_lines": 8,
+          "covered_branches": 0,
+          "total_branches": 4,
+          "line_percent": 12.5,
+          "branch_percent": 0.0
+        }
+      }
+    ],
+    "line_gain": 41.1764705882353,
+    "branch_gain": 0.0
+  },
+  "kept_tests": 1,
+  "dropped": [
+    {
+      "name": "test_remove_item",
+      "function": "Cart.remove_item",
+      "reason": "still_failing",
+      "detail": "NameError: name 'pytest' is not defined"
+    }
+  ],
+  "suspected_bugs": [],
+  "by_origin": [
+    {
+      "origin": "llm_free",
+      "tests": 1,
+      "arcs_added": 0
+    }
+  ],
+  "llm_usage": {
+    "requests": 11,
+    "cache_hits": 0,
+    "prompt_tokens": 7178,
+    "completion_tokens": 9411
+  },
+  "duration_s": 268.53531977700004,
+  "model": "qwen2.5-coder-0.5b-instruct",
+  "passed_first_run": 1,
+  "passed_after_repair": 0
+}

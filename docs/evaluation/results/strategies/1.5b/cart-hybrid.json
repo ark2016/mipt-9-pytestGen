@@ -1,0 +1,203 @@
+{
+  "module": "shop.cart",
+  "strategy": "hybrid",
+  "output_path": "/home/runner/work/mipt-9-pytestGen/mipt-9-pytestGen/out/test_cart-hybrid.py",
+  "delta": {
+    "before": {
+      "covered_lines": 0,
+      "total_lines": 34,
+      "covered_branches": 0,
+      "total_branches": 14,
+      "line_percent": 0.0,
+      "branch_percent": 0.0
+    },
+    "after": {
+      "covered_lines": 31,
+      "total_lines": 34,
+      "covered_branches": 11,
+      "total_branches": 14,
+      "line_percent": 91.17647058823529,
+      "branch_percent": 78.57142857142857
+    },
+    "per_function": [
+      {
+        "function": "Cart.__init__",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 4,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 0.0,
+          "branch_percent": 100.0
+        },
+        "after": {
+          "covered_lines": 4,
+          "total_lines": 4,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "Cart.add_item",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 11,
+          "covered_branches": 0,
+          "total_branches": 8,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 10,
+          "total_lines": 11,
+          "covered_branches": 7,
+          "total_branches": 8,
+          "line_percent": 90.9090909090909,
+          "branch_percent": 87.5
+        }
+      },
+      {
+        "function": "Cart.remove_item",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 4,
+          "covered_branches": 0,
+          "total_branches": 2,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 3,
+          "total_lines": 4,
+          "covered_branches": 1,
+          "total_branches": 2,
+          "line_percent": 75.0,
+          "branch_percent": 50.0
+        }
+      },
+      {
+        "function": "Cart.total",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 3,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 0.0,
+          "branch_percent": 100.0
+        },
+        "after": {
+          "covered_lines": 3,
+          "total_lines": 3,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "Cart.parse_qty",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 8,
+          "covered_branches": 0,
+          "total_branches": 4,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 7,
+          "total_lines": 8,
+          "covered_branches": 3,
+          "total_branches": 4,
+          "line_percent": 87.5,
+          "branch_percent": 75.0
+        }
+      }
+    ],
+    "line_gain": 91.17647058823529,
+    "branch_gain": 78.57142857142857
+  },
+  "kept_tests": 9,
+  "dropped": [
+    {
+      "name": "test_add_item_total_qty_exceeds_limit",
+      "function": "Cart.add_item",
+      "reason": "still_failing",
+      "detail": "Failed: DID NOT RAISE ValueError"
+    },
+    {
+      "name": "test_remove_item_merge_existing_line",
+      "function": "Cart.remove_item",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert {} == {'apple': (0.5, 5)}"
+    },
+    {
+      "name": "test_remove_item_non_positive_price",
+      "function": "Cart.remove_item",
+      "reason": "still_failing",
+      "detail": "ValueError: price must be positive"
+    },
+    {
+      "name": "test_remove_item_quantity_outside_range",
+      "function": "Cart.remove_item",
+      "reason": "still_failing",
+      "detail": "TypeError: Cart.remove_item() takes 2 positional arguments but 3 were given"
+    },
+    {
+      "name": "test_remove_item_total_qty_exceeds_limit",
+      "function": "Cart.remove_item",
+      "reason": "still_failing",
+      "detail": "TypeError: Cart.remove_item() takes 2 positional arguments but 3 were given"
+    }
+  ],
+  "suspected_bugs": [
+    {
+      "function": "Cart.parse_qty",
+      "inputs": {
+        "text": "3.5"
+      },
+      "observed": "raises ValueError: quantity must be a whole number, got '3.5'",
+      "explanation": "The function raises ValueError for '3.5' which contradicts the docstring."
+    },
+    {
+      "function": "Cart.parse_qty",
+      "inputs": {
+        "text": "101"
+      },
+      "observed": "raises ValueError: quantity out of range: 101",
+      "explanation": "The function raises ValueError for '0' which contradicts the docstring."
+    },
+    {
+      "function": "Cart.parse_qty",
+      "inputs": {
+        "text": "abc"
+      },
+      "observed": "raises ValueError: quantity must be a whole number, got 'abc'",
+      "explanation": "The function raises ValueError for 'abc' which contradicts the docstring."
+    }
+  ],
+  "by_origin": [
+    {
+      "origin": "llm_slot",
+      "tests": 3,
+      "arcs_added": 3
+    },
+    {
+      "origin": "llm_free",
+      "tests": 6,
+      "arcs_added": 8
+    }
+  ],
+  "llm_usage": {
+    "requests": 40,
+    "cache_hits": 0,
+    "prompt_tokens": 19756,
+    "completion_tokens": 6877
+  },
+  "duration_s": 383.01054189700005,
+  "model": "qwen2.5-coder-1.5b-instruct",
+  "passed_first_run": 9,
+  "passed_after_repair": 0
+}

@@ -1,0 +1,7 @@
+module,strategy,exit_code,wall_s
+pricing,hybrid,0,96
+pricing,llm,0,411
+cart,hybrid,0,314
+cart,llm,0,269
+textkit,hybrid,0,61
+textkit,llm,0,173

@@ -1,0 +1,239 @@
+{
+  "module": "textkit",
+  "strategy": "llm",
+  "output_path": "/home/runner/work/mipt-9-pytestGen/mipt-9-pytestGen/out/test_textkit-llm.py",
+  "delta": {
+    "before": {
+      "covered_lines": 0,
+      "total_lines": 38,
+      "covered_branches": 0,
+      "total_branches": 24,
+      "line_percent": 0.0,
+      "branch_percent": 0.0
+    },
+    "after": {
+      "covered_lines": 31,
+      "total_lines": 38,
+      "covered_branches": 18,
+      "total_branches": 24,
+      "line_percent": 81.57894736842105,
+      "branch_percent": 75.0
+    },
+    "per_function": [
+      {
+        "function": "slugify",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 11,
+          "covered_branches": 0,
+          "total_branches": 8,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 10,
+          "total_lines": 11,
+          "covered_branches": 6,
+          "total_branches": 8,
+          "line_percent": 90.9090909090909,
+          "branch_percent": 75.0
+        }
+      },
+      {
+        "function": "is_palindrome",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 5,
+          "covered_branches": 0,
+          "total_branches": 2,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 1,
+          "total_lines": 5,
+          "covered_branches": 0,
+          "total_branches": 2,
+          "line_percent": 20.0,
+          "branch_percent": 0.0
+        }
+      },
+      {
+        "function": "truncate",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 8,
+          "covered_branches": 0,
+          "total_branches": 6,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 6,
+          "total_lines": 8,
+          "covered_branches": 4,
+          "total_branches": 6,
+          "line_percent": 75.0,
+          "branch_percent": 66.66666666666667
+        }
+      },
+      {
+        "function": "classify_password",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 11,
+          "covered_branches": 0,
+          "total_branches": 8,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 11,
+          "total_lines": 11,
+          "covered_branches": 8,
+          "total_branches": 8,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "_count_char_classes",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 3,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 0.0,
+          "branch_percent": 100.0
+        },
+        "after": {
+          "covered_lines": 3,
+          "total_lines": 3,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      }
+    ],
+    "line_gain": 81.57894736842105,
+    "branch_gain": 75.0
+  },
+  "kept_tests": 17,
+  "dropped": [
+    {
+      "name": "test_is_palindrome_ignore_case",
+      "function": "is_palindrome",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert False == True"
+    },
+    {
+      "name": "test_is_palindrome_ignore_spaces",
+      "function": "is_palindrome",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert False == True"
+    },
+    {
+      "name": "test_is_palindrome_ignore_case_and_spaces",
+      "function": "is_palindrome",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert False == True"
+    },
+    {
+      "name": "test_is_palindrome_invalid_input",
+      "function": "is_palindrome",
+      "reason": "still_failing",
+      "detail": "AttributeError: 'int' object has no attribute 'lower'"
+    },
+    {
+      "name": "test_truncate_longer_than_limit",
+      "function": "truncate",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 'He...' == 'Hello...'"
+    },
+    {
+      "name": "test_truncate_with_suffix",
+      "function": "truncate",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 'Hello W!!!' == 'Hello World!!!'"
+    },
+    {
+      "name": "test_truncate_with_suffix_shorter_than_limit",
+      "function": "truncate",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 'He!!!' == 'Hello...'"
+    },
+    {
+      "name": "test_slugify_max_length",
+      "function": "slugify",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 'hello-worl' == 'hello-world'"
+    },
+    {
+      "name": "test_is_palindrome_ignore_case",
+      "function": "is_palindrome",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert False == True"
+    },
+    {
+      "name": "test_is_palindrome_ignore_spaces",
+      "function": "is_palindrome",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert False == True"
+    },
+    {
+      "name": "test_is_palindrome_ignore_case_and_spaces",
+      "function": "is_palindrome",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert False == True"
+    },
+    {
+      "name": "test_truncate_equal_to_limit_2",
+      "function": "slugify",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 'example-te' == 'example-text'"
+    },
+    {
+      "name": "test_is_palindrome_ignore_case",
+      "function": "is_palindrome",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert False == True"
+    },
+    {
+      "name": "test_is_palindrome_ignore_spaces",
+      "function": "is_palindrome",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert False == True"
+    },
+    {
+      "name": "test_is_palindrome_ignore_case_and_spaces",
+      "function": "is_palindrome",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert False == True"
+    },
+    {
+      "name": "test_truncate_equal_to_limit_2_2",
+      "function": "truncate",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 'hello' == 'hello...'"
+    }
+  ],
+  "suspected_bugs": [],
+  "by_origin": [
+    {
+      "origin": "llm_free",
+      "tests": 17,
+      "arcs_added": 18
+    }
+  ],
+  "llm_usage": {
+    "requests": 42,
+    "cache_hits": 0,
+    "prompt_tokens": 17876,
+    "completion_tokens": 6712
+  },
+  "duration_s": 334.21084081100025,
+  "model": "qwen2.5-coder-1.5b-instruct",
+  "passed_first_run": 17,
+  "passed_after_repair": 0
+}

@@ -3,7 +3,7 @@
   "new_experiment_url": "https://github.com/ark2016/mipt-9-pytestGen/actions/runs/43495705978",
   "ci_url": "https://github.com/ark2016/mipt-9-pytestGen/actions/runs/43495706627",
   "mbpp_experiment_url": "https://github.com/ark2016/mipt-9-pytestGen/actions/runs/42826762843",
-  "note": "Files copied byte-for-byte from the published GitHub run artifacts; library-run.zip repackages the entire library-report artifact. MBPP comes from its separate historical run.",
+  "note": "Files copied byte-for-byte from the published GitHub run artifacts; library-run.zip repackages the entire library-report artifact. MBPP comes from its separate historical run. strategies/ holds the JSON reports and runs.csv of the bench-strategies.yml run, copied byte-for-byte from its artifacts.",
   "files": [
     {
       "name": "heuristic-report.json",
@@ -24,6 +24,78 @@
       "name": "mbpp-report.json",
       "bytes": 63513,
       "sha256": "070bcafda937b69e3d796945e49afb9c6c6122d48082dbb20839bb2f67db1f35"
+    },
+    {
+      "name": "strategies/0.5b/cart-hybrid.json",
+      "bytes": 3954,
+      "sha256": "d81caa244f43d0a44c2de45ca1771ac3ff7631596007ec5304371a482bc2ec90"
+    },
+    {
+      "name": "strategies/0.5b/cart-llm.json",
+      "bytes": 3673,
+      "sha256": "ed76924937085587281ea935590f193d797bdeddd189d32e56fcc4ad1db80ab7"
+    },
+    {
+      "name": "strategies/0.5b/pricing-hybrid.json",
+      "bytes": 3662,
+      "sha256": "242edb06e04731da338688b31d806c6638ca648059067b972a7cc7577a015e5d"
+    },
+    {
+      "name": "strategies/0.5b/pricing-llm.json",
+      "bytes": 4232,
+      "sha256": "8455f9e4467cf256a9354aebca08958c6984d9b0aae0921b810d3f0da85067fe"
+    },
+    {
+      "name": "strategies/0.5b/runs.csv",
+      "bytes": 142,
+      "sha256": "f357667a578bbda7808baca3bdc5e84b2c918da4ce2f38ab79a17d7a3da075a8"
+    },
+    {
+      "name": "strategies/0.5b/textkit-hybrid.json",
+      "bytes": 3601,
+      "sha256": "0389066d15d60bf8c93cf0300c57d3576368ca21ee46cae48d0904bc551683df"
+    },
+    {
+      "name": "strategies/0.5b/textkit-llm.json",
+      "bytes": 3727,
+      "sha256": "c0698bee28163bbcdc3c13c33d8aac37afdbf1cbc7f0267d5a54b40bda843317"
+    },
+    {
+      "name": "strategies/1.5b/cart-hybrid.json",
+      "bytes": 5490,
+      "sha256": "4329d9e8c80250dbc2c91de2fceb9af9988a52dada5f42b03531d8f79ebda145"
+    },
+    {
+      "name": "strategies/1.5b/cart-llm.json",
+      "bytes": 4443,
+      "sha256": "e2f6c8c13eab9c0e2c0bb5c5efb4bf1b2b98de0e0fbc6d7c77d240a9747137c1"
+    },
+    {
+      "name": "strategies/1.5b/pricing-hybrid.json",
+      "bytes": 4066,
+      "sha256": "23b5b952c7ce5cd5c1456688816bf4dd063abad8d40b34757c346b430d2bc2fe"
+    },
+    {
+      "name": "strategies/1.5b/pricing-llm.json",
+      "bytes": 9402,
+      "sha256": "2184175b5af8694daf26291465517cae6b8c3a6b67c3e7810d52d219339ef0f9"
+    },
+    {
+      "name": "strategies/1.5b/runs.csv",
+      "bytes": 143,
+      "sha256": "9d76160a2f29338397b41f8e394f99755f972888650a150668b90d25577cfdbe"
+    },
+    {
+      "name": "strategies/1.5b/textkit-hybrid.json",
+      "bytes": 4874,
+      "sha256": "5f20d048c1f0afc7907b3ae0f48f89f53d6ad7e3ef737b988fde0c1ea499e23c"
+    },
+    {
+      "name": "strategies/1.5b/textkit-llm.json",
+      "bytes": 6573,
+      "sha256": "5377b90414ab309808e8cd4697b8febddf29737b4760af02c949243aeceed3cc"
     }
-  ]
+  ],
+  "strategies_measured_commit": "c72af78869bf42b562a29fc52ec77211d1f0237d",
+  "strategies_experiment_url": "https://github.com/ark2016/mipt-9-pytestGen/actions/runs/47536900103"
 }

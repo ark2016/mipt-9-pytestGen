@@ -1,0 +1,149 @@
+{
+  "module": "textkit",
+  "strategy": "llm",
+  "output_path": null,
+  "delta": {
+    "before": {
+      "covered_lines": 0,
+      "total_lines": 0,
+      "covered_branches": 0,
+      "total_branches": 0,
+      "line_percent": 100.0,
+      "branch_percent": 100.0
+    },
+    "after": {
+      "covered_lines": 0,
+      "total_lines": 0,
+      "covered_branches": 0,
+      "total_branches": 0,
+      "line_percent": 100.0,
+      "branch_percent": 100.0
+    },
+    "per_function": [
+      {
+        "function": "slugify",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 0,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        },
+        "after": {
+          "covered_lines": 0,
+          "total_lines": 0,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "is_palindrome",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 0,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        },
+        "after": {
+          "covered_lines": 0,
+          "total_lines": 0,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "truncate",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 0,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        },
+        "after": {
+          "covered_lines": 0,
+          "total_lines": 0,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "classify_password",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 0,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        },
+        "after": {
+          "covered_lines": 0,
+          "total_lines": 0,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "_count_char_classes",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 0,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        },
+        "after": {
+          "covered_lines": 0,
+          "total_lines": 0,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      }
+    ],
+    "line_gain": 0.0,
+    "branch_gain": 0.0
+  },
+  "kept_tests": 0,
+  "dropped": [
+    {
+      "name": "test_slugify",
+      "function": "slugify",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert '1234567890-1...90-1234567890' == '1234567890-1234567890'"
+    },
+    {
+      "name": "test_clamp_caps_values_above_limit",
+      "function": "classify_password",
+      "reason": "still_failing",
+      "detail": "NameError: name 'classify' is not defined"
+    }
+  ],
+  "suspected_bugs": [],
+  "by_origin": [],
+  "llm_usage": {
+    "requests": 7,
+    "cache_hits": 0,
+    "prompt_tokens": 4452,
+    "completion_tokens": 5758
+  },
+  "duration_s": 172.56943378899996,
+  "model": "qwen2.5-coder-0.5b-instruct",
+  "passed_first_run": 0,
+  "passed_after_repair": 0
+}

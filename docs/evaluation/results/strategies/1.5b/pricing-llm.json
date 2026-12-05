@@ -1,0 +1,324 @@
+{
+  "module": "shop.pricing",
+  "strategy": "llm",
+  "output_path": "/home/runner/work/mipt-9-pytestGen/mipt-9-pytestGen/out/test_pricing-llm.py",
+  "delta": {
+    "before": {
+      "covered_lines": 18,
+      "total_lines": 48,
+      "covered_branches": 9,
+      "total_branches": 34,
+      "line_percent": 37.5,
+      "branch_percent": 26.470588235294116
+    },
+    "after": {
+      "covered_lines": 38,
+      "total_lines": 48,
+      "covered_branches": 24,
+      "total_branches": 34,
+      "line_percent": 79.16666666666667,
+      "branch_percent": 70.58823529411765
+    },
+    "per_function": [
+      {
+        "function": "discount",
+        "before": {
+          "covered_lines": 8,
+          "total_lines": 11,
+          "covered_branches": 5,
+          "total_branches": 8,
+          "line_percent": 72.72727272727273,
+          "branch_percent": 62.5
+        },
+        "after": {
+          "covered_lines": 9,
+          "total_lines": 11,
+          "covered_branches": 6,
+          "total_branches": 8,
+          "line_percent": 81.81818181818181,
+          "branch_percent": 75.0
+        }
+      },
+      {
+        "function": "shipping_cost",
+        "before": {
+          "covered_lines": 1,
+          "total_lines": 16,
+          "covered_branches": 0,
+          "total_branches": 12,
+          "line_percent": 6.25,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 12,
+          "total_lines": 16,
+          "covered_branches": 8,
+          "total_branches": 12,
+          "line_percent": 75.0,
+          "branch_percent": 66.66666666666667
+        }
+      },
+      {
+        "function": "validate_promo",
+        "before": {
+          "covered_lines": 1,
+          "total_lines": 8,
+          "covered_branches": 0,
+          "total_branches": 6,
+          "line_percent": 12.5,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 8,
+          "total_lines": 8,
+          "covered_branches": 6,
+          "total_branches": 6,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "loyalty_level",
+        "before": {
+          "covered_lines": 6,
+          "total_lines": 10,
+          "covered_branches": 4,
+          "total_branches": 8,
+          "line_percent": 60.0,
+          "branch_percent": 50.0
+        },
+        "after": {
+          "covered_lines": 6,
+          "total_lines": 10,
+          "covered_branches": 4,
+          "total_branches": 8,
+          "line_percent": 60.0,
+          "branch_percent": 50.0
+        }
+      },
+      {
+        "function": "free_shipping",
+        "before": {
+          "covered_lines": 1,
+          "total_lines": 2,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 50.0,
+          "branch_percent": 100.0
+        },
+        "after": {
+          "covered_lines": 2,
+          "total_lines": 2,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      }
+    ],
+    "line_gain": 41.66666666666667,
+    "branch_gain": 44.117647058823536
+  },
+  "kept_tests": 31,
+  "dropped": [
+    {
+      "name": "test_discount",
+      "function": "discount",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 80.0 == 85.75"
+    },
+    {
+      "name": "test_shipping_cost_express_foreign_low",
+      "function": "shipping_cost",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 10.0 == 5.0"
+    },
+    {
+      "name": "test_shipping_cost_express_foreign_high",
+      "function": "shipping_cost",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 10.3 == 10.0"
+    },
+    {
+      "name": "test_validate_promo_6_to_12_chars",
+      "function": "validate_promo",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert True == False"
+    },
+    {
+      "name": "test_validate_promo_startswith_save",
+      "function": "validate_promo",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert True == False"
+    },
+    {
+      "name": "test_validate_promo_endswith_vip",
+      "function": "validate_promo",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert True == False"
+    },
+    {
+      "name": "test_discount_invalid_inputs_2",
+      "function": "discount",
+      "reason": "still_failing",
+      "detail": "Failed: DID NOT RAISE ValueError"
+    },
+    {
+      "name": "test_loyalty_level_four_points_2",
+      "function": "discount",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 80.0 == 93.75"
+    },
+    {
+      "name": "test_loyalty_level_one_point_2",
+      "function": "discount",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 85.0 == 95.0"
+    },
+    {
+      "name": "test_loyalty_level_three_points_2",
+      "function": "discount",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 85.0 == 96.25"
+    },
+    {
+      "name": "test_loyalty_level_two_points_2",
+      "function": "discount",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 80.0 == 97.5"
+    },
+    {
+      "name": "test_shipping_cost_express_2",
+      "function": "shipping_cost",
+      "reason": "still_failing",
+      "detail": "assert 11.5 == 12.0"
+    },
+    {
+      "name": "test_shipping_cost_express_foreign_2",
+      "function": "shipping_cost",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 14.5 == 18.0"
+    },
+    {
+      "name": "test_shipping_cost_positive_weight_2",
+      "function": "shipping_cost",
+      "reason": "still_failing",
+      "detail": "assert 5.75 == 7.5"
+    },
+    {
+      "name": "test_validate_promo_invalid_length_2",
+      "function": "validate_promo",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert True == False"
+    },
+    {
+      "name": "test_discount_invalid_inputs_2",
+      "function": "discount",
+      "reason": "still_failing",
+      "detail": "Failed: DID NOT RAISE ValueError"
+    },
+    {
+      "name": "test_loyalty_level_four_points_2",
+      "function": "discount",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 80.0 == 94.5"
+    },
+    {
+      "name": "test_loyalty_level_one_point_2",
+      "function": "discount",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 85.0 == 95.0"
+    },
+    {
+      "name": "test_loyalty_level_three_points_2",
+      "function": "discount",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 80.0 == 95.5"
+    },
+    {
+      "name": "test_loyalty_level_two_points_2",
+      "function": "discount",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 85.0 == 95.0"
+    },
+    {
+      "name": "test_shipping_cost_express_2",
+      "function": "shipping_cost",
+      "reason": "still_failing",
+      "detail": "assert 11.5 == 15.0"
+    },
+    {
+      "name": "test_shipping_cost_express_foreign_2",
+      "function": "shipping_cost",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 14.5 == 18.0"
+    },
+    {
+      "name": "test_shipping_cost_positive_weight_2",
+      "function": "shipping_cost",
+      "reason": "still_failing",
+      "detail": "assert 6.5 == 12.0"
+    },
+    {
+      "name": "test_validate_promo_not_reserved_2",
+      "function": "validate_promo",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert not True"
+    },
+    {
+      "name": "test_validate_promo_valid_length_2",
+      "function": "validate_promo",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert False"
+    },
+    {
+      "name": "test_free_shipping_100",
+      "function": "free_shipping",
+      "reason": "still_failing",
+      "detail": "assert False is True"
+    }
+  ],
+  "suspected_bugs": [
+    {
+      "function": "validate_promo",
+      "inputs": {
+        "test": "test_validate_promo_startswith_save"
+      },
+      "observed": "AssertionError: assert True == False",
+      "explanation": "the test failed as first written and was rewritten to match the current behaviour; if the docstring of validate_promo supports the original expectation, the code has a bug"
+    },
+    {
+      "function": "validate_promo",
+      "inputs": {
+        "test": "test_validate_promo_invalid_length_2"
+      },
+      "observed": "AssertionError: assert True == False",
+      "explanation": "the test failed as first written and was rewritten to match the current behaviour; if the docstring of validate_promo supports the original expectation, the code has a bug"
+    },
+    {
+      "function": "validate_promo",
+      "inputs": {
+        "test": "test_validate_promo_reserved_code_2"
+      },
+      "observed": "AssertionError: assert False",
+      "explanation": "the test failed as first written and was rewritten to match the current behaviour; if the docstring of validate_promo supports the original expectation, the code has a bug"
+    }
+  ],
+  "by_origin": [
+    {
+      "origin": "llm_free",
+      "tests": 31,
+      "arcs_added": 15
+    }
+  ],
+  "llm_usage": {
+    "requests": 68,
+    "cache_hits": 0,
+    "prompt_tokens": 35518,
+    "completion_tokens": 12685
+  },
+  "duration_s": 632.2078465349999,
+  "model": "qwen2.5-coder-1.5b-instruct",
+  "passed_first_run": 30,
+  "passed_after_repair": 1
+}

@@ -1,0 +1,190 @@
+{
+  "module": "textkit",
+  "strategy": "hybrid",
+  "output_path": "/home/runner/work/mipt-9-pytestGen/mipt-9-pytestGen/out/test_textkit-hybrid.py",
+  "delta": {
+    "before": {
+      "covered_lines": 0,
+      "total_lines": 38,
+      "covered_branches": 0,
+      "total_branches": 24,
+      "line_percent": 0.0,
+      "branch_percent": 0.0
+    },
+    "after": {
+      "covered_lines": 29,
+      "total_lines": 38,
+      "covered_branches": 18,
+      "total_branches": 24,
+      "line_percent": 76.3157894736842,
+      "branch_percent": 75.0
+    },
+    "per_function": [
+      {
+        "function": "slugify",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 11,
+          "covered_branches": 0,
+          "total_branches": 8,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 10,
+          "total_lines": 11,
+          "covered_branches": 7,
+          "total_branches": 8,
+          "line_percent": 90.9090909090909,
+          "branch_percent": 87.5
+        }
+      },
+      {
+        "function": "is_palindrome",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 5,
+          "covered_branches": 0,
+          "total_branches": 2,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 5,
+          "total_lines": 5,
+          "covered_branches": 2,
+          "total_branches": 2,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "truncate",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 8,
+          "covered_branches": 0,
+          "total_branches": 6,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 8,
+          "total_lines": 8,
+          "covered_branches": 6,
+          "total_branches": 6,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "classify_password",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 11,
+          "covered_branches": 0,
+          "total_branches": 8,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 5,
+          "total_lines": 11,
+          "covered_branches": 3,
+          "total_branches": 8,
+          "line_percent": 45.45454545454545,
+          "branch_percent": 37.5
+        }
+      },
+      {
+        "function": "_count_char_classes",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 3,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 0.0,
+          "branch_percent": 100.0
+        },
+        "after": {
+          "covered_lines": 1,
+          "total_lines": 3,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 33.333333333333336,
+          "branch_percent": 100.0
+        }
+      }
+    ],
+    "line_gain": 76.3157894736842,
+    "branch_gain": 75.0
+  },
+  "kept_tests": 31,
+  "dropped": [
+    {
+      "name": "test_classify_password_weak",
+      "function": "classify_password",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 'too short' == 'weak'"
+    },
+    {
+      "name": "test_classify_password_medium",
+      "function": "classify_password",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 'too short' == 'medium'"
+    },
+    {
+      "name": "test_classify_password_strong",
+      "function": "classify_password",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert 'too short' == 'strong'"
+    }
+  ],
+  "suspected_bugs": [
+    {
+      "function": "slugify",
+      "inputs": {
+        "text": "",
+        "max_length": 0
+      },
+      "observed": "raises ValueError: max_length must be positive",
+      "explanation": "The function raises a ValueError when max_length is 0, which contradicts the documentation."
+    },
+    {
+      "function": "truncate",
+      "inputs": {
+        "text": "",
+        "limit": -1
+      },
+      "observed": "raises ValueError: limit must be non-negative",
+      "explanation": "The function raises a ValueError when limit is negative, which contradicts the documentation."
+    }
+  ],
+  "by_origin": [
+    {
+      "origin": "z3",
+      "tests": 10,
+      "arcs_added": 9
+    },
+    {
+      "origin": "llm_slot",
+      "tests": 19,
+      "arcs_added": 8
+    },
+    {
+      "origin": "llm_free",
+      "tests": 2,
+      "arcs_added": 1
+    }
+  ],
+  "llm_usage": {
+    "requests": 21,
+    "cache_hits": 0,
+    "prompt_tokens": 8944,
+    "completion_tokens": 3947
+  },
+  "duration_s": 212.4119584890002,
+  "model": "qwen2.5-coder-1.5b-instruct",
+  "passed_first_run": 31,
+  "passed_after_repair": 0
+}

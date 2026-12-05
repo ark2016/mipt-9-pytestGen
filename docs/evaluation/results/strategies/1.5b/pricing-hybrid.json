@@ -1,0 +1,164 @@
+{
+  "module": "shop.pricing",
+  "strategy": "hybrid",
+  "output_path": "/home/runner/work/mipt-9-pytestGen/mipt-9-pytestGen/out/test_pricing-hybrid.py",
+  "delta": {
+    "before": {
+      "covered_lines": 18,
+      "total_lines": 48,
+      "covered_branches": 9,
+      "total_branches": 34,
+      "line_percent": 37.5,
+      "branch_percent": 26.470588235294116
+    },
+    "after": {
+      "covered_lines": 48,
+      "total_lines": 48,
+      "covered_branches": 34,
+      "total_branches": 34,
+      "line_percent": 100.0,
+      "branch_percent": 100.0
+    },
+    "per_function": [
+      {
+        "function": "discount",
+        "before": {
+          "covered_lines": 8,
+          "total_lines": 11,
+          "covered_branches": 5,
+          "total_branches": 8,
+          "line_percent": 72.72727272727273,
+          "branch_percent": 62.5
+        },
+        "after": {
+          "covered_lines": 11,
+          "total_lines": 11,
+          "covered_branches": 8,
+          "total_branches": 8,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "shipping_cost",
+        "before": {
+          "covered_lines": 1,
+          "total_lines": 16,
+          "covered_branches": 0,
+          "total_branches": 12,
+          "line_percent": 6.25,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 16,
+          "total_lines": 16,
+          "covered_branches": 12,
+          "total_branches": 12,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "validate_promo",
+        "before": {
+          "covered_lines": 1,
+          "total_lines": 8,
+          "covered_branches": 0,
+          "total_branches": 6,
+          "line_percent": 12.5,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 8,
+          "total_lines": 8,
+          "covered_branches": 6,
+          "total_branches": 6,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "loyalty_level",
+        "before": {
+          "covered_lines": 6,
+          "total_lines": 10,
+          "covered_branches": 4,
+          "total_branches": 8,
+          "line_percent": 60.0,
+          "branch_percent": 50.0
+        },
+        "after": {
+          "covered_lines": 10,
+          "total_lines": 10,
+          "covered_branches": 8,
+          "total_branches": 8,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "free_shipping",
+        "before": {
+          "covered_lines": 1,
+          "total_lines": 2,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 50.0,
+          "branch_percent": 100.0
+        },
+        "after": {
+          "covered_lines": 2,
+          "total_lines": 2,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      }
+    ],
+    "line_gain": 62.5,
+    "branch_gain": 73.52941176470588
+  },
+  "kept_tests": 44,
+  "dropped": [],
+  "suspected_bugs": [
+    {
+      "function": "free_shipping",
+      "inputs": {
+        "order_total": 100.0
+      },
+      "observed": "False",
+      "explanation": "The function name and docstring both say '>= 100', but the code uses '>'."
+    },
+    {
+      "function": "free_shipping",
+      "inputs": {
+        "order_total": 99.0
+      },
+      "observed": "False",
+      "explanation": "The function name and docstring both say '>= 100', but the code uses '>'."
+    }
+  ],
+  "by_origin": [
+    {
+      "origin": "z3",
+      "tests": 38,
+      "arcs_added": 23
+    },
+    {
+      "origin": "llm_slot",
+      "tests": 6,
+      "arcs_added": 2
+    }
+  ],
+  "llm_usage": {
+    "requests": 6,
+    "cache_hits": 0,
+    "prompt_tokens": 2995,
+    "completion_tokens": 1046
+  },
+  "duration_s": 63.040974817,
+  "model": "qwen2.5-coder-1.5b-instruct",
+  "passed_first_run": 44,
+  "passed_after_repair": 0
+}

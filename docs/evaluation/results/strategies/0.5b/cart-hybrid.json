@@ -1,0 +1,160 @@
+{
+  "module": "shop.cart",
+  "strategy": "hybrid",
+  "output_path": "/home/runner/work/mipt-9-pytestGen/mipt-9-pytestGen/out/test_cart-hybrid.py",
+  "delta": {
+    "before": {
+      "covered_lines": 0,
+      "total_lines": 34,
+      "covered_branches": 0,
+      "total_branches": 14,
+      "line_percent": 0.0,
+      "branch_percent": 0.0
+    },
+    "after": {
+      "covered_lines": 19,
+      "total_lines": 34,
+      "covered_branches": 2,
+      "total_branches": 14,
+      "line_percent": 55.88235294117647,
+      "branch_percent": 14.285714285714286
+    },
+    "per_function": [
+      {
+        "function": "Cart.__init__",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 4,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 0.0,
+          "branch_percent": 100.0
+        },
+        "after": {
+          "covered_lines": 4,
+          "total_lines": 4,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "Cart.add_item",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 11,
+          "covered_branches": 0,
+          "total_branches": 8,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 1,
+          "total_lines": 11,
+          "covered_branches": 0,
+          "total_branches": 8,
+          "line_percent": 9.090909090909092,
+          "branch_percent": 0.0
+        }
+      },
+      {
+        "function": "Cart.remove_item",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 4,
+          "covered_branches": 0,
+          "total_branches": 2,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 1,
+          "total_lines": 4,
+          "covered_branches": 0,
+          "total_branches": 2,
+          "line_percent": 25.0,
+          "branch_percent": 0.0
+        }
+      },
+      {
+        "function": "Cart.total",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 3,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 0.0,
+          "branch_percent": 100.0
+        },
+        "after": {
+          "covered_lines": 3,
+          "total_lines": 3,
+          "covered_branches": 0,
+          "total_branches": 0,
+          "line_percent": 100.0,
+          "branch_percent": 100.0
+        }
+      },
+      {
+        "function": "Cart.parse_qty",
+        "before": {
+          "covered_lines": 0,
+          "total_lines": 8,
+          "covered_branches": 0,
+          "total_branches": 4,
+          "line_percent": 0.0,
+          "branch_percent": 0.0
+        },
+        "after": {
+          "covered_lines": 6,
+          "total_lines": 8,
+          "covered_branches": 2,
+          "total_branches": 4,
+          "line_percent": 75.0,
+          "branch_percent": 50.0
+        }
+      }
+    ],
+    "line_gain": 55.88235294117647,
+    "branch_gain": 14.285714285714286
+  },
+  "kept_tests": 2,
+  "dropped": [
+    {
+      "name": "test_add_item",
+      "function": "Cart.add_item",
+      "reason": "still_failing",
+      "detail": "AssertionError: assert (2.5, 3) == (2.5, 5)"
+    },
+    {
+      "name": "test_remove_item",
+      "function": "Cart.remove_item",
+      "reason": "still_failing",
+      "detail": "Failed: DID NOT RAISE KeyError"
+    }
+  ],
+  "suspected_bugs": [],
+  "by_origin": [
+    {
+      "origin": "llm_slot",
+      "tests": 1,
+      "arcs_added": 2
+    },
+    {
+      "origin": "llm_free",
+      "tests": 1,
+      "arcs_added": 0
+    }
+  ],
+  "llm_usage": {
+    "requests": 18,
+    "cache_hits": 0,
+    "prompt_tokens": 12679,
+    "completion_tokens": 9582
+  },
+  "duration_s": 313.112516069,
+  "model": "qwen2.5-coder-0.5b-instruct",
+  "passed_first_run": 2,
+  "passed_after_repair": 0
+}
